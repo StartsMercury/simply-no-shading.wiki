@@ -1,3 +1,14 @@
+# [4.0.0](https://github.com/StartsMercury/simply-no-shading/tree/99df82ce4c6d813b3682d9078c67ce198f394abf)
+
+ - added new toggle options
+   - Shade All - overwrites other options when enabled
+   - Shade Blocks
+   - Shade Clouds
+   - Shade Fluids
+ - no longer logs an info message if specific Fabric API modules aren't present
+ - now includes required Fabric API modules
+ - replaced the shading option with a button to the shading settings screen
+
 # [3.0.0](https://github.com/StartsMercury/simply-no-shading/tree/6b8f099c50f64f535313cdcb76091425adbce302)
 
  - added a new option to toggle shading, it can be found in Video Settings
