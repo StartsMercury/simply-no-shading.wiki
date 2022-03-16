@@ -1,4 +1,4 @@
-## [2.0.0](https://github.com/StartsMercury/simply-no-shading/tree/6b8f099c50f64f535313cdcb76091425adbce302)
+# [2.0.0](https://github.com/StartsMercury/simply-no-shading/tree/6b8f099c50f64f535313cdcb76091425adbce302)
 
  - added a new option to toggle shading, it can be found in Video Settings
  - added a new key mapping to toggle shading in-game
