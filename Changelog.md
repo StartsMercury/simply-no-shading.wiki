@@ -1,3 +1,9 @@
+## [4.1.0](https://github.com/StartsMercury/simply-no-shading/tree/14cf13512a554afedeb1b5e169c25d3720107280)
+
+ - fixed an issue where certain options are functional
+   - Shade Blocks
+   - Shade Fluids
+
 # [4.0.0](https://github.com/StartsMercury/simply-no-shading/tree/99df82ce4c6d813b3682d9078c67ce198f394abf)
 
  - added new toggle options
