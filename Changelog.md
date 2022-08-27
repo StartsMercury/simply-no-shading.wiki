@@ -1,6 +1,6 @@
 # 5.0.1
 
- - Fixed a crashed caused by reading a malformed config json ([#65](https://github.com/StartsMercury/simply-no-shading/issues/65))
+ - Fixed a crashed caused by reading malformed config json ([#65](https://github.com/StartsMercury/simply-no-shading/issues/65))
 
 # 5.0.0 (Rewrite)
 
