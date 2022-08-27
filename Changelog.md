@@ -4,6 +4,15 @@
 
 # 5.0.0 (Rewrite)
 
+### Configuration
+ - Shading
+   - Blocks
+   - Enhanced Block Entities (only available with [Enhanced Block Entities](https://github.com/FoundationGames/EnhancedBlockEntities) installed)
+   - Clouds
+   - Liquids
+ - Smart Reload - when enabled will perform checks to avoid unnecessary chunk reloading
+ - Smart Reload Message - when enabled will inform the user whenever smart reload was able to avoid a reload
+
 ### Key Mappings
 
  - Open Settings Screen
