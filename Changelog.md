@@ -4,7 +4,13 @@
 
 # 5.0.0 (Rewrite)
 
-TODO
+### Key Mappings
+
+ - Open Settings Screen
+ - Toggle Block Shading
+ - Toggle Cloud Shading
+ - Toggle Enhanced Block Entity Shading
+ - Toggle Liquid Shading
 
 # [4.1.0](https://github.com/StartsMercury/simply-no-shading/tree/14cf13512a554afedeb1b5e169c25d3720107280)
 
