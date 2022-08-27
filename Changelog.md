@@ -1,4 +1,12 @@
-## [4.1.0](https://github.com/StartsMercury/simply-no-shading/tree/14cf13512a554afedeb1b5e169c25d3720107280)
+# 5.0.1
+
+ - Fixed a crashed caused by reading a malformed config json ([#65](https://github.com/StartsMercury/simply-no-shading/issues/65))
+
+# 5.0.0 (Rewrite)
+
+TODO
+
+# [4.1.0](https://github.com/StartsMercury/simply-no-shading/tree/14cf13512a554afedeb1b5e169c25d3720107280)
 
  - fixed an issue where certain options are functional
    - Shade Blocks
