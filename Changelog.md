@@ -12,6 +12,13 @@
  - Toggle Enhanced Block Entity Shading
  - Toggle Liquid Shading
 
+### Togglable Shadings
+
+ - Blocks
+ - Block Entities (only available with [Enhanced Block Entities](https://github.com/FoundationGames/EnhancedBlockEntities) installed)
+ - Clouds
+ - Liquids
+
 # [4.1.0](https://github.com/StartsMercury/simply-no-shading/tree/14cf13512a554afedeb1b5e169c25d3720107280)
 
  - fixed an issue where certain options are functional
