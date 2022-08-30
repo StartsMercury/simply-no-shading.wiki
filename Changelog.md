@@ -1,7 +1,7 @@
 # *5.0.2 (Upcoming)*
 
 
- - Removed some lines in fabric.mod.json
+ - Removed some lines in the fabric.mod.json
  - Updated build scripts
 
 # 5.0.1
