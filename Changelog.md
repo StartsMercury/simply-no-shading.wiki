@@ -1,4 +1,4 @@
-# *5.0.2 (Upcoming)*
+# *5.0.2*
 
 
  - Removed some lines in the fabric.mod.json
