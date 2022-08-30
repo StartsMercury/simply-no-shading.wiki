@@ -4,6 +4,10 @@
  - Removed some lines in the fabric.mod.json
  - Updated build scripts
 
+# *5.0.2-snapshot.1*
+
+A test version automatically uploaded as a test
+
 # 5.0.1
 
  - Fixed a crashed caused by reading malformed config json ([#65](https://github.com/StartsMercury/simply-no-shading/issues/65))
