@@ -1,12 +1,13 @@
-# *5.0.2*
+# *5.0.3*
 
 
  - Removed some lines in the fabric.mod.json
  - Updated build scripts
 
-# 5.0.3-snapshot.3
+# 5.0.3-snapshot.2
 
  - Also upload to CurseForge
+ - *Also a typo leading to 5.0.2 being skipped*
 
 # 5.0.2-snapshot.2
 
