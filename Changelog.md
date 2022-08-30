@@ -4,6 +4,10 @@
  - Removed some lines in the fabric.mod.json
  - Updated build scripts
 
+# 5.0.3-snapshot.3
+
+ - Also upload to CurseForge
+
 # 5.0.2-snapshot.2
 
  - Fixed version name format
