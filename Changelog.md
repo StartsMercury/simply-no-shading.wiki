@@ -4,7 +4,7 @@
  - Removed some lines in the fabric.mod.json
  - Updated build scripts
 
-# *5.0.2-snapshot.2*
+# 5.0.2-snapshot.2
 
  - Fixed version name format
  - Include sources jar
