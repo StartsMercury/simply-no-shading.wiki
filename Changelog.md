@@ -4,9 +4,11 @@
  - Removed some lines in the fabric.mod.json
  - Updated build scripts
 
-# 5.0.3-pre.1
+# 5.0.3-pre.3
 
- - Also release to GitHub (excluding alpha versions)
+# 5.0.3-pre.2
+
+# 5.0.3-pre.1
 
 # 5.0.3-snapshot.2
 
