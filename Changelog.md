@@ -4,6 +4,8 @@
  - Removed some lines in the fabric.mod.json
  - Updated build scripts
 
+# 5.0.3-pre.4
+
 # 5.0.3-pre.3
 
 # 5.0.3-pre.2
