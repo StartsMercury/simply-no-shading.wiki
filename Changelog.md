@@ -5,6 +5,8 @@
 
 # 5.0.3-pre.4
 
+ - Finalizing publish action
+
 # 5.0.3-pre.3
 
 # 5.0.3-pre.2
