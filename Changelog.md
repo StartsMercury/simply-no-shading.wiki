@@ -1,11 +1,5 @@
 # 5.0.4
 
-# 5.0.4-rc.1
-
-# 5.0.4-pre.1
-
-# 5.0.4-snapshot.2
-
 # 5.0.4-snapshot.1 (Removed)
 
  - Attempts to fix for published releases being alpha
