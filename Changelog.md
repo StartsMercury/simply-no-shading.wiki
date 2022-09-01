@@ -1,3 +1,13 @@
+# 5.0.4
+
+# 5.0.4-rc.1
+
+# 5.0.4-pre.1
+
+# 5.0.4-snapshot.1
+
+ - Attempts to fix for published releases being alpha
+
 # 5.0.3
 
  - Officially supports 1.19.2 (Its the 1.19 jar*, but tagged for 1.19.2)
