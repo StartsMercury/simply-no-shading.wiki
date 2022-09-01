@@ -1,5 +1,6 @@
 # 5.0.3
 
+ - Officially supports 1.19.2 (Its the 1.19 jar*, but tagged for 1.19.2)
  - Removed some lines in the fabric.mod.json
  - Updated build scripts
 
