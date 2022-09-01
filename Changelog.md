@@ -1,5 +1,7 @@
 # 5.0.4
 
+ - Fixed published releases being alpha
+
 # 5.0.4-snapshot.1 (Removed)
 
  - Attempts to fix for published releases being alpha
