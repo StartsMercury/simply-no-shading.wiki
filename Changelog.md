@@ -27,6 +27,8 @@
  - Also upload to CurseForge
  - *Also a typo leading to 5.0.2 being skipped*
 
+# 5.0.2 (Accidentally Skipped)
+
 # 5.0.2-snapshot.2
 
  - Fixed version name format
