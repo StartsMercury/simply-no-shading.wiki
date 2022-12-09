@@ -12,6 +12,7 @@
 ## Technical
 
  - Updated Gradle Wrapper to 7.6
+ - Cleaned and commented `build.gradle`, no longer relying on the extra script `mods.gradle`
  - Formatting changed. ~I totally didn't lose the old configurations :')~
  - Deprecated `SimplyNoShadingFabricSettingsScreen.BEDROCKIFY_LOADED` as it is no longer needed
  - Deprecated `SimplyNoShadingFabricSettingsScreen::canRenderPanorama` will now always return `true`
