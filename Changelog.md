@@ -18,6 +18,16 @@
  - Deprecated `SimplyNoShadingFabricSettingsScreen::canRenderPanorama` will now always return `true`
  - Deprecated `SimplyNoShadingFabricSettingsScreen::shouldRenderDirtBackground` will now always return `false`
 
+# 5.1.0-pre.2 (Upcoming)
+
+## Changes
+
+ - 1.19.3 support
+
+## Technical
+
+ - Deprecated `ShadingSettingsScreen`, instead use the SpruceUI equivalent in the same subpackage
+
 # 5.1.0-pre.1
 
 ## Changes
