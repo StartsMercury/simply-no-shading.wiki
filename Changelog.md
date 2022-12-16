@@ -18,6 +18,26 @@
  - Deprecated `SimplyNoShadingFabricSettingsScreen::canRenderPanorama` will now always return `true`
  - Deprecated `SimplyNoShadingFabricSettingsScreen::shouldRenderDirtBackground` will now always return `false`
 
+# 5.1.0-pre.1
+
+## Changes
+
+ - Settings screen will always show the title screen panorama regardless of BedrockIfy being present.
+
+## Fixes
+
+ - [#85](https://github.com/StartsMercury/simply-no-shading/issues/85) &ndash; Shading Settings Won't Save
+ - Support [BedrockIfy 1.5.1](https://modrinth.com/mod/bedrockify/version/1.5.1+mc1.19.1-2)
+
+## Technical
+
+ - Updated Gradle Wrapper to 7.6
+ - Cleaned and commented `build.gradle`, no longer relying on the extra script `mods.gradle`
+ - Formatting changed. ~I totally didn't lose the old configurations :')~
+ - Deprecated `SimplyNoShadingFabricSettingsScreen.BEDROCKIFY_LOADED` as it is no longer needed
+ - Deprecated `SimplyNoShadingFabricSettingsScreen::canRenderPanorama` will now always return `true`
+ - Deprecated `SimplyNoShadingFabricSettingsScreen::shouldRenderDirtBackground` will now always return `false`
+
 # 5.0.4
 
  - Fixed published releases being alpha
