@@ -27,6 +27,7 @@
 ## Technical
 
  - Deprecated `ShadingSettingsScreen`, instead use the SpruceUI equivalent in the same subpackage
+ - Deprecated `SimplyNoShadingClientMod.java`, instead use the direct subclass in the same subpackage
 
 # 5.1.0-pre.1
 
