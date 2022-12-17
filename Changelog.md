@@ -28,6 +28,7 @@
 
  - Deprecated `ShadingSettingsScreen`, instead use the SpruceUI equivalent in the same subpackage
  - Deprecated `SimplyNoShadingClientMod`, instead use the direct subclass in the same subpackage
+ - Separated the Build workflow into *Push* Build and Pull Request Build
 
 # 5.1.0-pre.1
 
