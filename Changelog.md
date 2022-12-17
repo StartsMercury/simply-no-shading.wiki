@@ -18,7 +18,7 @@
  - Deprecated `SimplyNoShadingFabricSettingsScreen::canRenderPanorama` will now always return `true`
  - Deprecated `SimplyNoShadingFabricSettingsScreen::shouldRenderDirtBackground` will now always return `false`
 
-# 5.1.0-pre.2 (Upcoming)
+# 5.1.0-pre.2
 
 ## Changes
 
