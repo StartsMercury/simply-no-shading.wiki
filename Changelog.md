@@ -2,6 +2,7 @@
 
 ## Changes
 
+ - 1.19.3 support
  - Settings screen will always show the title screen panorama regardless of BedrockIfy being present.
 
 ## Fixes
@@ -13,7 +14,11 @@
 
  - Updated Gradle Wrapper to 7.6
  - Cleaned and commented `build.gradle`, no longer relying on the extra script `mods.gradle`
+ - Separated the Build workflow into *Push* Build and Pull Request Build
  - Formatting changed. ~I totally didn't lose the old configurations :')~
+ - Formatter changes for line wrappings with chained functions and parameters
+ - Deprecated `ShadingSettingsScreen`, instead use the SpruceUI equivalent in the same subpackage
+ - Deprecated `SimplyNoShadingClientMod`, instead use the direct subclass in the same subpackage
  - Deprecated `SimplyNoShadingFabricSettingsScreen.BEDROCKIFY_LOADED` as it is no longer needed
  - Deprecated `SimplyNoShadingFabricSettingsScreen::canRenderPanorama` will now always return `true`
  - Deprecated `SimplyNoShadingFabricSettingsScreen::shouldRenderDirtBackground` will now always return `false`
