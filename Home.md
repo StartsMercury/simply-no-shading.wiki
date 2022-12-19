@@ -10,3 +10,4 @@ A normal day for a normal YouTube user, me, noticing slight differences from the
 
 ## Generated Resource Pack Mimic
 
+The user is now looking for ways to attain similar behavior to OptiFine Internal Shaders. They stumbled on a wiki about models, more importantly, `shade: false`; this, when applied to each face of a model, will produce the desired mimic of the said shader. The user made a quick code in Java to manipulate all of Minecraft's models to have the same flag set. It delivered its purpose, apart from affecting fluids that were accounted for by the shader. The user would soon realize that he may be able to make a mod instead.
