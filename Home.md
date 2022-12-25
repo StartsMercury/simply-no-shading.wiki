@@ -6,7 +6,7 @@ Welcome to Simply No Shading Wiki.
 
 ## Inspiration | ft. OptiFine Internal Shaders
 
-A normal day for a normal YouTube user, me, noticing slight differences from their favorite Minecraft YouTuber's in-game visuals. The user proceeded to Google the phenomenon, which brought them to Reddit threads containing the answer. They, the Youtuber, were using OptiFine Internal Shaders with the Old Lighting option on. The user then tried these settings only for them to realize its effects on their game's performance.
+A normal day for a normal YouTube user, me, noticing slight differences from their favorite Minecraft YouTuber's in-game visuals. The user proceeded to search on Google about the phenomenon, which brought them to Reddit threads containing the answer. They, the YouTuber, were using OptiFine Internal Shaders with the Old Lighting option on. The user then tried these settings only for them to realize its effects on their game's performance.
 
 ## Generated Resource Pack Mimic
 
@@ -14,7 +14,7 @@ The user is now looking for ways to attain similar behavior to OptiFine Internal
 
 ## No Shades | The Precursor
 
-This mod is able to scale the shading to be unnoticeable, noticeable, and to completely black. The mod got abandoned due to it not having a proper scope, and an unhappy implementation in code.
+This mod can scale the shading to be unnoticeable, noticeable, and completely black. The mod got abandoned due to it not having a proper scope and an unhappy implementation in code.
 
 ## Simply No Shading
 
