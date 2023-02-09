@@ -15,12 +15,15 @@
 ## Changes
 
  - Fused block and fluid toggle to just block. ~~You don't know how cleaner it is now :')~~
+ - EnhancedBlockEntities' models are also affected by the block shading toggle and thus there won't be a separate toggle for it unfortunately.
  - Literally, simplified code :D. ~~I feel better :)~~
+ - Removed advanced options, they weren't that useful...
  - CurseForge uploads no longer contain the sources jar.
 
 ## Known Issues
 
  - Modrinth upload failed me :')
+ - Chunks reload when saving config changes while shaders are on. ~~I forgot :)~~
 
 # 5.1.0 (Not Coming Unfortunately)
 
