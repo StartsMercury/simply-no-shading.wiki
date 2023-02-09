@@ -1,4 +1,18 @@
-# 5.1.0 (Upcoming)
+# 6.0.0 (Upcoming)
+
+# 6.0.0-snapshot.1
+
+## Changes
+
+ - Fused block and fluid toggle to just block. ~~You don't know how cleaner it is now :')~~
+ - Literally, simplified code :D. ~~I feel better :)~~
+ - CurseForge uploads no longer contains the sources jar.
+
+## Known Issues
+
+ - Modrinth upload failed me :')
+
+# 5.1.0 (Not Coming Unfortunately)
 
 ## Changes
 
