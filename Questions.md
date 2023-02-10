@@ -34,6 +34,6 @@ Unlikely. I update the mod on my free time and Forge, the monolith, with my toas
 
 Maybe... maybe when the mod no longer works with Quilt. But the best case is no issue which also means happy me :D. ~~Please Quilt don't, please have mercy :')~~
 
-### Will You Support Mod <insert name>?
+### Will You Support Mod XXX?
 
-If it needs changesbon my end to make the shading toggle work, sure! Though if it's OptiFine <?--ayl brek ur knee caps--> its a big no :).
+If it needs changes on my end to make the shading toggle work, sure! Though if its OptiFine or it's closed-source, then there's not much I can do.
