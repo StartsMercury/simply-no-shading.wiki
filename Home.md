@@ -18,4 +18,4 @@ This mod can scale the shading to be unnoticeable, noticeable, and completely bl
 
 ## Simply No Shading
 
-This mod, the one your currently reading the history of, mimics OptiFine Internal Shaders. It supports toggling shading for certain types of objects (e.g. Blocks, Fluids, Block Entities, Clouds, and probably a few more added in the future).
+This mod, the one your currently reading the history of, mimics OptiFine Internal Shaders. It supports toggling shading for blocks and clouds.
