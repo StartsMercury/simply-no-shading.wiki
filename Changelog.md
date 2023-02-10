@@ -8,7 +8,7 @@
 
 ## Changes
 
- - Temporarily removed the sources jar from Modrinth uploads temporarily
+ - Temporarily removed the sources jar from Modrinth uploads
 
 # 6.0.0-snapshot.1
 
