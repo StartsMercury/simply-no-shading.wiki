@@ -1,5 +1,11 @@
 # 6.0.0 (Upcoming)
 
+# 6.0.0-snapshot.3 (In-progress)
+
+### Fixes
+
+ - Support for Sodium's Cloud Renderer
+
 # 6.0.0-snapshot.2
 
 ## Fixes
@@ -24,6 +30,7 @@
 
  - Modrinth upload failed me :')
  - Chunks reload when saving config changes while shaders are on. ~~I forgot :)~~
+ - Sodium's Cloud Renderer is unaffected by the cloud toggle
 
 # 5.1.0 (Not Coming Unfortunately)
 
