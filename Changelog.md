@@ -1,10 +1,22 @@
 # 6.0.0 (Upcoming)
 
+# 6.0.0-pre.4
+
+## Fixes
+
+# 6.0.0-pre.3
+
+# 6.0.0-pre.2
+
 # 6.0.0-pre.1
 
 ## Changes
 
  - Updated Test Runs
+
+## Known Issues
+
+ - Modrinth upload issues (also affects GitHub release)
 
 # 6.0.0-snapshot.3
 
