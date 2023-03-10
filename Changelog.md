@@ -1,10 +1,17 @@
 # 6.0.0 (Upcoming)
 
-# 6.0.0-snapshot.3 (In-progress)
+# 6.0.0-pre.1
 
-### Fixes
+## Changes
+
+ - Updated Test Runs
+
+# 6.0.0-snapshot.3
+
+## Fixes
 
  - Support for Sodium's Cloud Renderer
+ - Mixin plugin tries to apply removed mixins
 
 # 6.0.0-snapshot.2
 
