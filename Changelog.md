@@ -4,6 +4,8 @@
 
 ## Fixes
 
+ - Modrinth upload (and GitHub release)
+
 # 6.0.0-pre.3
 
 # 6.0.0-pre.2
