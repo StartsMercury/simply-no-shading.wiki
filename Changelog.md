@@ -4,7 +4,7 @@
 
 ## Changes
 
- - Updated on description to match the GitHub description
+ - Updated description to match the GitHub description
 
 # 6.0.0-pre.4
 
