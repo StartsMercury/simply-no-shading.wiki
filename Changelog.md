@@ -1,10 +1,17 @@
 # 6.0.0 (Upcoming)
 
+# 6.0.0-rc.1
+
+## Changes
+
+ - Updated on description to match the GitHub description
+
 # 6.0.0-pre.4
 
 ## Fixes
 
  - Modrinth upload (and GitHub release)
+ - Confirmed that EBE is no longer incompatible ([#83](https://github.com/StartsMercury/simply-no-shading/issues/83))
 
 # 6.0.0-pre.3
 
