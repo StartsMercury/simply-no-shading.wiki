@@ -1,4 +1,4 @@
-# 6.0.0 (Upcoming)
+# 6.0.0 (Coming Soon)
 
 # 6.0.0-rc.1
 
