@@ -10,7 +10,7 @@
 
 ## Fixes
 
- - Modrinth upload (and GitHub release)
+ - Modrinth upload
  - Confirmed that EBE is no longer incompatible ([#83](https://github.com/StartsMercury/simply-no-shading/issues/83))
 
 # 6.0.0-pre.3
@@ -25,7 +25,7 @@
 
 ## Known Issues
 
- - Modrinth upload issues (also affects GitHub release)
+ - Modrinth upload issues
 
 # 6.0.0-snapshot.3
 
