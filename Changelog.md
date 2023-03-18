@@ -1,4 +1,15 @@
-# 6.0.0 (Coming Soon)
+# 6.0.0
+
+## Changes
+
+ - Fused liquid shading toggle and EBE models' with blocks
+ - Rewritten
+ - Support for Sodium's Cloud Renderer
+ - Updated description to match the GitHub description
+
+## Fixes
+
+ - EBE should be compatible now ([#83](https://github.com/StartsMercury/simply-no-shading/issues/83))
 
 # 6.0.0-rc.1
 
