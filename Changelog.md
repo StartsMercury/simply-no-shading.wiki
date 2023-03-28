@@ -1,3 +1,12 @@
+# 6.0.1
+
+## Changes
+
+ - Support for 1.19.4
+ - No more panorama in config screen
+   - It's still a feature in BedrockIfy though!
+   - I can't get it to work now anyways
+
 # 6.0.0
 
 ## Changes
