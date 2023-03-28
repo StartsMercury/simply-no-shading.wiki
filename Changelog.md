@@ -1,3 +1,9 @@
+# 6.0.2
+
+## Fixes
+
+ - Fixed errors on CurseForge publishing
+
 # 6.0.1
 
 ## Changes
