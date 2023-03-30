@@ -1,3 +1,13 @@
+# 6.0.3
+
+## Changes
+
+ - Updated fabric.mod.json
+
+## Fixes
+
+ - Fix unmatched version on launch in snapshots
+
 # 6.0.2
 
 ## Fixes
