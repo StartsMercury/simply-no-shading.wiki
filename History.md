@@ -12,7 +12,9 @@ While nosing around the Minecraft resource pack wiki. I stumbled upon a rather i
 
 ## No Shades | The Precursor
 
-This mod can scale the shading to be unnoticeable, noticeable, and completely black. The mod got abandoned due to it not having a proper scope and an unhappy implementation in code.
+Some time has passed and I have just walked away from a certain mod maker application due to the many headaches it needlessly gave me. I attained no valuable outputs or takeaways. It is by this time that I learned about Sodium and the Fabric mod loader. It was a hope to me that it might be more performant than my previous setup. It surely was and I'm not going back. The modularity was amazing, my experience was great despite some dependency issues here and there at the start. I am very comfortable with my new setup. I am liking Fabric.
+
+I'm getting comfortable with the experience that I soon tried making a mod myself. The guides were very helpful. I believe the first mod I have ever made was No Shades. It allowed manipulating the shade brightness on blocks with a slider. It mostly centered around that, until everything went south as I didn't have a scope that leashes my ideas. My code grew more unsatisfactory to me. This is not what I wanted it to be. Soon after, the mod will be replaced by a new one. One that will learn from these mistakes.
 
 ## Simply No Shading
 
