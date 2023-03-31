@@ -1,3 +1,9 @@
+# 6.0.4
+
+## Fixes
+
+ - Resolved mixin crash with Sodium 0.4.9
+
 # 6.0.3
 
 ## Changes
