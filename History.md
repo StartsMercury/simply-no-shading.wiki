@@ -2,7 +2,9 @@
 
 ## Inspiration | ft. OptiFine Internal Shaders
 
-A normal day for a normal YouTube user, me, noticing slight differences from their favorite Minecraft YouTuber's in-game visuals. The user proceeded to search on Google about the phenomenon, which brought them to Reddit threads containing the answer. They, the YouTuber, were using OptiFine Internal Shaders with the Old Lighting option on. The user then tried these settings only for them to realize its effects on their game's performance.
+It was a normal day for a regular watching YouTube videos for me when I noticed a subtle difference in the gameplay footage from a favorite Minecraft YouTuber [MCYT] of mine. "It was gorgeous" I taught. I then figured that I should try it. I had searched for it, only to find my answers on Reddit that point to an old video explanation from that same MCYT I mentioned. I then finally found how to do it, it was an OptiFine [OF] internal shader on a specific configuration. I finally can try it for myself.
+
+"It's like theirs' gameplay footage" I figured. I then realized that my frames per second [FPS] plummeted. This is mostly due to my already underpowered hardware desperately relying on OF to even make playing Minecraft possible. I knew I couldn't endure a slideshow-like gameplay. I needed an alternative.
 
 ## Generated Resource Pack Mimic
 
