@@ -6,13 +6,13 @@ Welcome to the wiki! There is so much to talk about, hence the prepared categori
 
 Here are useful pages in learning somethings about the mod:
 
- - <b>[History](../History)</b> - delves into a brief journey of how this mod came to be.
+ - <b>[History](History)</b> - delves into a brief journey of how this mod came to be.
  - <b>Page 2</b> - Under Construction
 
 ## Using the Mod
 
 Here are useful pages in understanding how to use the mods.
 
- - <b>[Configuring](../Configuring) - explores the provided ways in which the mod can be tweaked
+ - <b>[Configuring](Configuring) - explores the provided ways in which the mod can be tweaked
  - <b>[Page 2]</b> - Under Construction
 
