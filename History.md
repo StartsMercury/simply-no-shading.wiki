@@ -6,9 +6,9 @@ It was a normal day for a regular watching YouTube videos for me when I noticed 
 
 "It's like theirs' gameplay footage" I figured. I then realized that my frames per second [FPS] plummeted. This is mostly due to my already underpowered hardware desperately relying on OF to even make playing Minecraft possible. I knew I couldn't endure a slideshow-like gameplay. I needed an alternative.
 
-## Generated Resource Pack Mimic
+## Generating a Bright Resource
 
-The user is now looking for ways to attain similar behavior to OptiFine Internal Shaders. They stumbled on a wiki about models, more importantly, `shade: false`; this, when applied to each face of a model, will produce the desired mimic of the said shader. The user made a quick code in Java to manipulate all of Minecraft's models to have the same flag set. It delivered its purpose, apart from affecting fluids that were accounted for by the shader. The user would soon realize that he may be able to make a mod instead.
+While nosing around the Minecraft resource pack wiki. I stumbled upon a rather interesting flag for block models: `shade: false`. I tried this flag myself using a quickly made custom resource pack. Later to find out that it just did the same with OF's (configured) internal shader. "What if I'd applied this flag to all of the vanilla models" I pondered. Soon, I'd be seeing myself making a quick Java code to automate this process of adding this flag to all of Minecraft's block models. This resulted in a resource pack that emulates the mentioned shader. This custom resource pack never surfaced as downloadable online.
 
 ## No Shades | The Precursor
 
