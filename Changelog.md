@@ -2,7 +2,7 @@
 
 ## Fixes
 
- - Resolved mixin crash with Sodium 0.4.9
+ - Resolved mixin crash with Sodium 0.4.9 ([#105](https://github.com/StartsMercury/simply-no-shading/issues/105))
 
 # 6.0.3
 
