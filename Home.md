@@ -14,6 +14,6 @@ Here are useful pages in learning somethings about the mod:
 
 Here are useful pages in understanding how to use the mods.
 
- - <b>[Configuring](Configuring) - explores the provided ways in which the mod can be tweaked
+ - <b>[Configuring](Configuring)</b> - explores the provided ways in which the mod can be tweaked
  - <b>[Page 2]</b> - Under Construction
 
