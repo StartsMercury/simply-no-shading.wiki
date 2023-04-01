@@ -7,7 +7,8 @@ Welcome to the wiki! There is so much to talk about, hence the prepared categori
 Here are useful pages in learning somethings about the mod:
 
  - <b>[History](History)</b> - delves into a brief journey of how this mod came to be.
- - <b>Page 2</b> - Under Construction
+ - <b>[Changelog](Changelog)</b> - mostly bullet-pointed list of changes between versions.
+ - <b>Page 3</b> - Under Construction
 
 ## Using the Mod
 
