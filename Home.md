@@ -12,7 +12,7 @@ Here are useful pages in learning somethings about the mod:
 
 ## Using the Mod
 
-Here are useful pages in understanding how to use the mods.
+Here are useful pages in understanding how to use the mod.
 
  - <b>[Configuring](Configuring)</b> - explores the provided ways in which the mod can be tweaked
  - <b>[Page 2]</b> - Under Construction
