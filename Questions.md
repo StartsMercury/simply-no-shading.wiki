@@ -2,38 +2,25 @@
 
 This page hosts a variety of questions you might need answers about the mod. Feel free to create an issue if you want a question answered and I'll mark it as documentation :D.
 
-### Is this a **Performance Mod**?
+## Questions Around Performance
 
-No.
+Simply No Shading aims to mimic the reference behavior of disabling shading and it may do it in whatever ways necessary, though with performance in mind. Despite this, Simply No Shading is not necessarily a performance mod.
 
-### Will It Affect Performance?
+## Support for Other Minecraft Versions
 
-Perceptually No.
+Currently, these are the target versions to support in the order of priority:
 
-### Will You Update to Minecraft 1.x.y?
+1. Latest Minor Version (e.g. `1.19.4`)
+2. Latest Snapshot/Pre-Release/Release Candidate (e.g. `23w13a`)
+3. Older Minor Versions of the Latest Major Version (e.g. `1.19.[1-3]`)
+4. Latest Minor Version of Older Major Versions (e.g. `1.18.2`, `1.17.1`, `1.16.5`)
 
-That is certain, I'll update the mod as soon as I have time `<3`.
+One thing to note that there is uncertainty with way older versions that are available through Legacy Fabric. Minecraft's way of applying shading then may be totally, or useful API could be missing which could hinder support.
 
-### Will You Update to Minecraft Snapshots?
+## Other Mod Loaders
 
-Maybe... maybe when I can convince myself after stable releases :).
+Developing different code with potentially also ported mods (e.g. Sodium ports to Forge like Rubidium) may factor with the unlikeliness. Despite this, it isn't impossible.
 
-### Will You Backport to Older Versions?
+## More Mod Support
 
-Maybe... maybe on versions that have requests for.
-
-### Will You Backport Past Fabric (Legacy Fabric)?
-
-I'm unsure. I haven't tried it and maybe Minecraft's way of applying shading is way different I might concede defeat :'). But who said I'm not going out without a fight >:D.
-
-### Will You Port to Forge?
-
-Unlikely. I update the mod on my free time and Forge, the monolith, with my toaster that can barely survive Gradle Loom builds, makes it more unlikely for me to do a separate version of the mod.
-
-### Will You Port to Quilt?
-
-Maybe... maybe when the mod no longer works with Quilt. But the best case is no issue which also means happy me :D. ~~Please Quilt don't, please have mercy :')~~
-
-### Will You Support Mod XXX?
-
-If it needs changes on my end to make the shading toggle work, sure! Though if its OptiFine or it's closed-source, then there's not much I can do.
+Support will be delivered if a mod is causing issues with Simply No Shading and it's caused by this mod. Though support may be deferred or rejected when that mod proves challenging to support (e.g. being closed-source, etc.).
