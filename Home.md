@@ -9,6 +9,7 @@ Here are useful pages in learning somethings about the mod:
  - <b>[History](History)</b> - delves into a brief journey of how this mod came to be.
  - <b>[Changelog](Changelog)</b> - mostly bullet-pointed list of changes between versions.
  - <b>[General Question](General-Questions)</b> - aims to resolve the most common of questions like performance or compatibility.
+ - <b>[Old Gallery](https://github.com/StartsMercury/simply-no-shading/blob/8223cb3e10d409c9e530db7787733fe7ed10f02e/GALLERY.md) - stand-in while the new gallery is in work-in-progress.
  - <b>Page 4</b> - Under Construction
 
 ## Using the Mod
