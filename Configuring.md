@@ -1,6 +1,6 @@
 # Configuring
 
-This mod has a config that this mod follows for customized functionality.
+This mod has a config that controls the behavior of the mod.
 
 ## Location
 
@@ -18,7 +18,7 @@ Using a Mapped Key:
 2. Enter a level, either single-player or multiplayer will work
 3. Use the kay mapping in-game
 
-If you wanted to locate the config file instead, then it is usually `config/simply-no-shading.json`.
+If you wanted to locate the config file instead, then it is usually in `.minecraft/config/simply-no-shading.json`.
 
 ## Options
 
