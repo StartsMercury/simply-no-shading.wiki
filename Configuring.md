@@ -26,3 +26,7 @@ If you wanted to locate the config file instead, then it is usually in `.minecra
 | :------------ | :------------------------------------------------ |
 | Block Shading | Controls block shading, excluding block entities. |
 | Cloud Shading | Controls cloud shading.                           |
+
+## Corruption
+
+The default settings will be used whenever the config file is missing, corrupted, or inaccessible to the mod at config (re)loading.
