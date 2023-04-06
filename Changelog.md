@@ -1,3 +1,13 @@
+# 6.0.6
+
+## Changes
+
+ - Panorama and level renders are back on the config screen
+
+## Fixes
+
+ - Issue with config screen panel backgrounds
+
 # 6.0.5
 
 ## Fixes
