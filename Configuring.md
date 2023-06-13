@@ -29,4 +29,4 @@ If you wanted to locate the config file instead, then it is usually in `.minecra
 
 ## Corruption
 
-The default settings is used whenever the config file is missing, corrupted, or inaccessible to the mod at config (re)loading.
+The config will reset to its defaults whenever it's corresponding file is missing, corrupted, or to some other reason (?)
