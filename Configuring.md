@@ -27,6 +27,6 @@ If you wanted to locate the config file instead, then it is usually in `.minecra
 | Block Shading | Controls block shading, excluding block entities. |
 | Cloud Shading | Controls cloud shading.                           |
 
-## Corruption
+## Fallback
 
 The config will reset to its defaults whenever it's corresponding file is missing, corrupted, or to some other reason (?)
