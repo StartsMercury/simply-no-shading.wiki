@@ -21,6 +21,8 @@ It is currently uncertain if versions older than what Fabric supports will be su
 
 Maintaining potentially different code or messing with a different build plugin may take time. Compatibility for ported mods (e.g. Sodium ports to Forge like Rubidium) may factor also take time. It isn't impossible, though it isn't a huge priority.
 
+For Quilt, as long as it can support Fabric mods with no change, then it's all good.
+
 ## More Mod Support
 
 Reported incompatibilities with other mods that will be looked at (unless it's a conflict with OptiFine then that can't be helped). Support is not guaranteed especially for closed-source mods.
