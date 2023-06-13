@@ -15,7 +15,7 @@ Currently, these are the target versions to support in the order of priority:
 3. Older Minor Versions of the Latest Major Version (e.g. `1.20.[1]`)
 4. Latest Minor Version of Older Major Versions (e.g. `1.19.4`, `1.18.2`)
 
-It is currently uncertain if versions older than what Fabric supports will be supported (through Legacy Fabric). Challenges like older internal code to mess with or dependencies may delay or hinder support (e.g. my inability to make translatable texts to work on 1.17.[1]).
+It is currently uncertain if versions older than what Fabric supports will be supported (through Legacy Fabric). Challenges like older internal code to mess with or dependencies may delay or hinder support (e.g. my inability to make translatable texts to work on `1.17.[1]`).
 
 ## Other Mod Loaders
 
