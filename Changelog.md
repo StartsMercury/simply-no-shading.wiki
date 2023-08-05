@@ -1,3 +1,7 @@
+# 6.0.8
+
+ - Fixed a single mixin to support Sodium 0.5.0
+
 # 6.0.7
 
  - Português (Brasil) and Português (Portugal) translations by [@FITFC](https://github.com/StartsMercury/simply-no-shading/pull/111)
