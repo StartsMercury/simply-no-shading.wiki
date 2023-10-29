@@ -17,17 +17,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## 6.0.6
 
-#### Changes
+#### Changed
 
  - Panorama and level renders are back on the config screen
 
-#### Fixes
+#### Fixed
 
  - Issue with config screen panel backgrounds
 
 ## 6.0.5
 
-#### Fixes
+#### Fixed
 
  - Resolved mixin crash with Sodium 0.4.9 ([##105](https://github.com/StartsMercury/simply-no-shading/issues/105))
 
@@ -35,23 +35,23 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## 6.0.3
 
-#### Changes
+#### Changed
 
  - Updated fabric.mod.json
 
-#### Fixes
+#### Fixed
 
  - Fix unmatched version on launch in snapshots
 
 ## 6.0.2
 
-#### Fixes
+#### Fixed
 
  - Fixed errors on CurseForge publishing
 
 ## 6.0.1
 
-#### Changes
+#### Changed
 
  - Support for 1.19.4
  - No more panorama in config screen
@@ -60,26 +60,26 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## 6.0.0
 
-#### Changes
+#### Changed
 
  - Fused liquid shading toggle and EBE models' with blocks
  - Rewritten
  - Support for Sodium's Cloud Renderer
  - Updated description to match the GitHub description
 
-#### Fixes
+#### Fixed
 
  - EBE should be compatible now ([##83](https://github.com/StartsMercury/simply-no-shading/issues/83))
 
 ## 6.0.0-rc.1
 
-#### Changes
+#### Changed
 
  - Updated description to match the GitHub description
 
 ## 6.0.0-pre.4
 
-#### Fixes
+#### Fixed
 
  - Modrinth upload
  - Confirmed that EBE is no longer incompatible ([##83](https://github.com/StartsMercury/simply-no-shading/issues/83))
@@ -90,7 +90,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## 6.0.0-pre.1
 
-#### Changes
+#### Changed
 
  - Updated Test Runs
 
@@ -100,24 +100,24 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## 6.0.0-snapshot.3
 
-#### Fixes
+#### Fixed
 
  - Support for Sodium's Cloud Renderer
  - Mixin plugin tries to apply removed mixins
 
 ## 6.0.0-snapshot.2
 
-#### Fixes
+#### Fixed
 
  - Modrinth upload issues
 
-#### Changes
+#### Changed
 
  - Temporarily removed the sources jar from Modrinth uploads
 
 ## 6.0.0-snapshot.1
 
-#### Changes
+#### Changed
 
  - Fused block and fluid toggle to just block. ~~You don't know how cleaner it is now :')~~
  - EnhancedBlockEntities' models are also affected by the block shading toggle and thus there won't be a separate toggle for it unfortunately.
@@ -133,12 +133,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## 5.1.0 (Not Coming Unfortunately)
 
-#### Changes
+#### Changed
 
  - 1.19.3 support
  - Settings screen will always show the title screen panorama regardless of BedrockIfy being present.
 
-#### Fixes
+#### Fixed
 
  - [##85](https://github.com/StartsMercury/simply-no-shading/issues/85) &ndash; Shading Settings Won't Save
  - Support [BedrockIfy 1.5.1](https://modrinth.com/mod/bedrockify/version/1.5.1+mc1.19.1-2)
@@ -163,7 +163,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## 5.1.0-pre.2
 
-#### Changes
+#### Changed
 
  - 1.19.3 support
 
@@ -176,11 +176,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## 5.1.0-pre.1
 
-#### Changes
+#### Changed
 
  - Settings screen will always show the title screen panorama regardless of BedrockIfy being present.
 
-#### Fixes
+#### Fixed
 
  - [##85](https://github.com/StartsMercury/simply-no-shading/issues/85) &ndash; Shading Settings Won't Save
  - Support [BedrockIfy 1.5.1](https://modrinth.com/mod/bedrockify/version/1.5.1+mc1.19.1-2)
