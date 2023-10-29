@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## Unreleased
 
+### Added
+
+ - A new experimental built-in resource pack that disables entity and item model shading.
+
+### Fixed
+
+ - Config defaulting to all off instead of applying OptiFine's Internal Shader
+
 ## 6.0.8
 
  - Fixed mixins to support [Sodium 0.5.0](https://github.com/CaffeineMC/sodium-fabric/releases/tag/mc1.20.1-0.5.0)
