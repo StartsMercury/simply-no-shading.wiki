@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 
  - A new experimental built-in resource pack that disables entity and item model shading.
+ - A new button in the config screen to access the resource pack selection screen.
 
 ### Fixed
 
