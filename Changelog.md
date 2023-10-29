@@ -1,114 +1,123 @@
-# 6.0.8
+# Changelog
+
+All notable changes to this project will be documented in this file.
+
+The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
+and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+
+## Unreleased
+
+## 6.0.8
 
  - Fixed mixins to support [Sodium 0.5.0](https://github.com/CaffeineMC/sodium-fabric/releases/tag/mc1.20.1-0.5.0)
 
-# 6.0.7
+## 6.0.7
 
  - Português (Brasil) and Português (Portugal) translations by [@FITFC](https://github.com/StartsMercury/simply-no-shading/pull/111)
 
-# 6.0.6
+## 6.0.6
 
-## Changes
+#### Changes
 
  - Panorama and level renders are back on the config screen
 
-## Fixes
+#### Fixes
 
  - Issue with config screen panel backgrounds
 
-# 6.0.5
+## 6.0.5
 
-## Fixes
+#### Fixes
 
- - Resolved mixin crash with Sodium 0.4.9 ([#105](https://github.com/StartsMercury/simply-no-shading/issues/105))
+ - Resolved mixin crash with Sodium 0.4.9 ([##105](https://github.com/StartsMercury/simply-no-shading/issues/105))
 
-# 6.0.4
+## 6.0.4
 
-# 6.0.3
+## 6.0.3
 
-## Changes
+#### Changes
 
  - Updated fabric.mod.json
 
-## Fixes
+#### Fixes
 
  - Fix unmatched version on launch in snapshots
 
-# 6.0.2
+## 6.0.2
 
-## Fixes
+#### Fixes
 
  - Fixed errors on CurseForge publishing
 
-# 6.0.1
+## 6.0.1
 
-## Changes
+#### Changes
 
  - Support for 1.19.4
  - No more panorama in config screen
    - It's still a feature in BedrockIfy though!
    - I can't get it to work now anyways
 
-# 6.0.0
+## 6.0.0
 
-## Changes
+#### Changes
 
  - Fused liquid shading toggle and EBE models' with blocks
  - Rewritten
  - Support for Sodium's Cloud Renderer
  - Updated description to match the GitHub description
 
-## Fixes
+#### Fixes
 
- - EBE should be compatible now ([#83](https://github.com/StartsMercury/simply-no-shading/issues/83))
+ - EBE should be compatible now ([##83](https://github.com/StartsMercury/simply-no-shading/issues/83))
 
-# 6.0.0-rc.1
+## 6.0.0-rc.1
 
-## Changes
+#### Changes
 
  - Updated description to match the GitHub description
 
-# 6.0.0-pre.4
+## 6.0.0-pre.4
 
-## Fixes
+#### Fixes
 
  - Modrinth upload
- - Confirmed that EBE is no longer incompatible ([#83](https://github.com/StartsMercury/simply-no-shading/issues/83))
+ - Confirmed that EBE is no longer incompatible ([##83](https://github.com/StartsMercury/simply-no-shading/issues/83))
 
-# 6.0.0-pre.3
+## 6.0.0-pre.3
 
-# 6.0.0-pre.2
+## 6.0.0-pre.2
 
-# 6.0.0-pre.1
+## 6.0.0-pre.1
 
-## Changes
+#### Changes
 
  - Updated Test Runs
 
-## Known Issues
+#### Known Issues
 
  - Modrinth upload issues
 
-# 6.0.0-snapshot.3
+## 6.0.0-snapshot.3
 
-## Fixes
+#### Fixes
 
  - Support for Sodium's Cloud Renderer
  - Mixin plugin tries to apply removed mixins
 
-# 6.0.0-snapshot.2
+## 6.0.0-snapshot.2
 
-## Fixes
+#### Fixes
 
  - Modrinth upload issues
 
-## Changes
+#### Changes
 
  - Temporarily removed the sources jar from Modrinth uploads
 
-# 6.0.0-snapshot.1
+## 6.0.0-snapshot.1
 
-## Changes
+#### Changes
 
  - Fused block and fluid toggle to just block. ~~You don't know how cleaner it is now :')~~
  - EnhancedBlockEntities' models are also affected by the block shading toggle and thus there won't be a separate toggle for it unfortunately.
@@ -116,25 +125,25 @@
  - Removed advanced options, they weren't that useful...
  - CurseForge uploads no longer contain the sources jar.
 
-## Known Issues
+#### Known Issues
 
  - Modrinth upload failed me :')
  - Chunks reload when saving config changes while shaders are on. ~~I forgot :)~~
  - Sodium's Cloud Renderer is unaffected by the cloud toggle
 
-# 5.1.0 (Not Coming Unfortunately)
+## 5.1.0 (Not Coming Unfortunately)
 
-## Changes
+#### Changes
 
  - 1.19.3 support
  - Settings screen will always show the title screen panorama regardless of BedrockIfy being present.
 
-## Fixes
+#### Fixes
 
- - [#85](https://github.com/StartsMercury/simply-no-shading/issues/85) &ndash; Shading Settings Won't Save
+ - [##85](https://github.com/StartsMercury/simply-no-shading/issues/85) &ndash; Shading Settings Won't Save
  - Support [BedrockIfy 1.5.1](https://modrinth.com/mod/bedrockify/version/1.5.1+mc1.19.1-2)
 
-## Technical
+#### Technical
 
  - Updated Gradle Wrapper to 7.6
  - Cleaned and commented `build.gradle`, no longer relying on the extra script `mods.gradle`
@@ -147,36 +156,36 @@
  - Deprecated `SimplyNoShadingFabricSettingsScreen::canRenderPanorama` will now always return `true`
  - Deprecated `SimplyNoShadingFabricSettingsScreen::shouldRenderDirtBackground` will now always return `false`
 
-# 5.1.0-snapshot.1 
+## 5.1.0-snapshot.1 
 
  - Downgraded to snapshot 
  - Kinda regret not starting with snapshot releases, oh well...
 
-# 5.1.0-pre.2
+## 5.1.0-pre.2
 
-## Changes
+#### Changes
 
  - 1.19.3 support
 
-## Technical
+#### Technical
 
  - Deprecated `ShadingSettingsScreen`, instead use the SpruceUI equivalent in the same subpackage
  - Deprecated `SimplyNoShadingClientMod`, instead use the direct subclass in the same subpackage
  - Separated the Build workflow into *Push* Build and Pull Request Build
  - Formatter changes for line wrappings with chained functions and parameters
 
-# 5.1.0-pre.1
+## 5.1.0-pre.1
 
-## Changes
+#### Changes
 
  - Settings screen will always show the title screen panorama regardless of BedrockIfy being present.
 
-## Fixes
+#### Fixes
 
- - [#85](https://github.com/StartsMercury/simply-no-shading/issues/85) &ndash; Shading Settings Won't Save
+ - [##85](https://github.com/StartsMercury/simply-no-shading/issues/85) &ndash; Shading Settings Won't Save
  - Support [BedrockIfy 1.5.1](https://modrinth.com/mod/bedrockify/version/1.5.1+mc1.19.1-2)
 
-## Technical
+#### Technical
 
  - Updated Gradle Wrapper to 7.6
  - Cleaned and commented `build.gradle`, no longer relying on the extra script `mods.gradle`
@@ -185,53 +194,53 @@
  - Deprecated `SimplyNoShadingFabricSettingsScreen::canRenderPanorama` will now always return `true`
  - Deprecated `SimplyNoShadingFabricSettingsScreen::shouldRenderDirtBackground` will now always return `false`
 
-# 5.0.4
+## 5.0.4
 
  - Fixed published releases being alpha
 
-# 5.0.4-snapshot.1 (Removed)
+## 5.0.4-snapshot.1 (Removed)
 
  - Attempts to fix for published releases being alpha
 
-# 5.0.3
+## 5.0.3
 
  - Officially supports 1.19.2 (Its the 1.19 jar*, but tagged for 1.19.2)
  - Removed some lines in the fabric.mod.json
  - Updated build scripts
 
-# 5.0.3-pre.4
+## 5.0.3-pre.4
 
  - Finalizing publish action
 
-# 5.0.3-pre.3
+## 5.0.3-pre.3
 
-# 5.0.3-pre.2
+## 5.0.3-pre.2
 
-# 5.0.3-pre.1
+## 5.0.3-pre.1
 
-# 5.0.3-snapshot.2
+## 5.0.3-snapshot.2
 
  - Also upload to CurseForge
  - *Also a typo leading to 5.0.2 being skipped*
 
-# 5.0.2 (Accidentally Skipped)
+## 5.0.2 (Accidentally Skipped)
 
-# 5.0.2-snapshot.2
+## 5.0.2-snapshot.2
 
  - Fixed version name format
  - Include sources jar
 
-# 5.0.2-snapshot.1
+## 5.0.2-snapshot.1
 
 A test version automatically uploaded as a test
 
-# 5.0.1
+## 5.0.1
 
- - Fixed a crashed caused by reading malformed config json ([#65](https://github.com/StartsMercury/simply-no-shading/issues/65))
+ - Fixed a crashed caused by reading malformed config json ([##65](https://github.com/StartsMercury/simply-no-shading/issues/65))
 
-# 5.0.0 (Rewrite)
+## 5.0.0 (Rewrite)
 
-### Configuration
+###### Configuration
  - Shading
    - Blocks
    - Enhanced Block Entities (only available with [Enhanced Block Entities](https://github.com/FoundationGames/EnhancedBlockEntities) installed)
@@ -240,7 +249,7 @@ A test version automatically uploaded as a test
  - Smart Reload - when enabled will perform checks to avoid unnecessary chunk reloading
  - Smart Reload Message - when enabled will inform the user whenever smart reload was able to avoid a reload
 
-### Key Mappings
+###### Key Mappings
 
  - Open Settings Screen
  - Toggle Block Shading
@@ -248,20 +257,20 @@ A test version automatically uploaded as a test
  - Toggle Enhanced Block Entity Shading
  - Toggle Liquid Shading
 
-### Togglable Shadings
+###### Togglable Shadings
 
  - Blocks
  - Block Entities (only available with [Enhanced Block Entities](https://github.com/FoundationGames/EnhancedBlockEntities) installed)
  - Clouds
  - Liquids
 
-# [4.1.0](https://github.com/StartsMercury/simply-no-shading/tree/14cf13512a554afedeb1b5e169c25d3720107280)
+## [4.1.0](https://github.com/StartsMercury/simply-no-shading/tree/14cf13512a554afedeb1b5e169c25d3720107280)
 
  - fixed an issue where certain options are functional
    - Shade Blocks
    - Shade Fluids
 
-# [4.0.0](https://github.com/StartsMercury/simply-no-shading/tree/99df82ce4c6d813b3682d9078c67ce198f394abf)
+## [4.0.0](https://github.com/StartsMercury/simply-no-shading/tree/99df82ce4c6d813b3682d9078c67ce198f394abf)
 
  - added new toggle options
    - Shade All - overwrites other options when enabled
@@ -272,7 +281,7 @@ A test version automatically uploaded as a test
  - now includes required Fabric API modules
  - replaced the shading option with a button to the shading settings screen
 
-# [3.0.0](https://github.com/StartsMercury/simply-no-shading/tree/6b8f099c50f64f535313cdcb76091425adbce302)
+## [3.0.0](https://github.com/StartsMercury/simply-no-shading/tree/6b8f099c50f64f535313cdcb76091425adbce302)
 
  - added a new option to toggle shading, it can be found in Video Settings
  - fixed an issue where the shading key mapping was unusable
@@ -280,11 +289,11 @@ A test version automatically uploaded as a test
  - now logs an info message if specific Fabric API modules aren't present
  - shading is now integrated into Minecraft's options file (options.txt)
 
-# [2.0.0](https://github.com/StartsMercury/simply-no-shading/tree/2f6b75e821cda84d45bf96125565f3133b99717d)
+## [2.0.0](https://github.com/StartsMercury/simply-no-shading/tree/2f6b75e821cda84d45bf96125565f3133b99717d)
 
  - added a new key mapping to toggle shading in-game (requires Fabric API)
 
-# [1.0.0](https://github.com/StartsMercury/simply-no-shading/tree/dd42f2d7e7e5cc478725303f70da51455a193794)
+## [1.0.0](https://github.com/StartsMercury/simply-no-shading/tree/dd42f2d7e7e5cc478725303f70da51455a193794)
 
  - shading disabled for blocks and fluids
  - Sodium compatibility
