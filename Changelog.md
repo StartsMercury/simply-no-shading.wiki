@@ -11,16 +11,31 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+ - Support for Minecraft 1.17.1
+ - Support for Minecraft 1.20.2
  - A new experimental built-in resource pack that disables entity and item model shading.
  - A new button in the config screen to access the resource pack selection screen.
-
-### Fixed
-
- - Config defaulting to all off instead of applying OptiFine's Internal Shader
 
 ### Known Issues
 
  - New unmapped translations are in English.
+
+## 6.0.9
+
+### Added
+
+ - Support for Minecraft 1.16.5
+
+### Removed
+
+ - Support for Minecraft 1.19.3
+ - Support for Minecraft 1.19.2
+ - Support for Minecraft 1.19.1
+ - Support for Minecraft 1.19
+
+### Fixed
+
+ - Config defaulting to all off instead of applying OptiFine's Internal Shader
 
 ## 6.0.8
 
