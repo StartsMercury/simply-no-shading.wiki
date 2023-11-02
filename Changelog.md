@@ -39,25 +39,29 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## 6.0.8
 
- - Fixed mixins to support [Sodium 0.5.0](https://github.com/CaffeineMC/sodium-fabric/releases/tag/mc1.20.1-0.5.0)
+### Changed
+
+ - Support for [Sodium 0.5.0](https://github.com/CaffeineMC/sodium-fabric/releases/tag/mc1.20.1-0.5.0)
 
 ## 6.0.7
+
+### Added
 
  - Português (Brasil) and Português (Portugal) translations by [@FITFC](https://github.com/StartsMercury/simply-no-shading/pull/111)
 
 ## 6.0.6
 
-#### Changed
+### Changed
 
  - Panorama and level renders are back on the config screen
 
-#### Fixed
+### Fixed
 
  - Issue with config screen panel backgrounds
 
 ## 6.0.5
 
-#### Fixed
+### Fixed
 
  - Resolved mixin crash with Sodium 0.4.9 ([##105](https://github.com/StartsMercury/simply-no-shading/issues/105))
 
@@ -65,51 +69,52 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## 6.0.3
 
-#### Changed
+### Changed
 
  - Updated fabric.mod.json
 
-#### Fixed
+### Fixed
 
- - Fix unmatched version on launch in snapshots
+ - Unmatched version on launch in snapshots
 
 ## 6.0.2
 
-#### Fixed
+### Fixed
 
- - Fixed errors on CurseForge publishing
+ - Errors on CurseForge publishing
 
 ## 6.0.1
 
+### Added
+
+ - Support for Minecraft 1.19.4
+
 #### Changed
 
- - Support for 1.19.4
- - No more panorama in config screen
-   - It's still a feature in BedrockIfy though!
-   - I can't get it to work now anyways
+ - Removed panorama background from config screen
 
 ## 6.0.0
 
-#### Changed
+### Changed
 
  - Fused liquid shading toggle and EBE models' with blocks
  - Rewritten
  - Support for Sodium's Cloud Renderer
  - Updated description to match the GitHub description
 
-#### Fixed
+### Fixed
 
  - EBE should be compatible now ([##83](https://github.com/StartsMercury/simply-no-shading/issues/83))
 
 ## 6.0.0-rc.1
 
-#### Changed
+### Changed
 
  - Updated description to match the GitHub description
 
 ## 6.0.0-pre.4
 
-#### Fixed
+### Fixed
 
  - Modrinth upload
  - Confirmed that EBE is no longer incompatible ([##83](https://github.com/StartsMercury/simply-no-shading/issues/83))
@@ -120,34 +125,34 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## 6.0.0-pre.1
 
-#### Changed
+### Changed
 
  - Updated Test Runs
 
-#### Known Issues
+### Known Issues
 
  - Modrinth upload issues
 
 ## 6.0.0-snapshot.3
 
-#### Fixed
+### Fixed
 
  - Support for Sodium's Cloud Renderer
  - Mixin plugin tries to apply removed mixins
 
 ## 6.0.0-snapshot.2
 
-#### Fixed
+### Fixed
 
  - Modrinth upload issues
 
-#### Changed
+### Changed
 
  - Temporarily removed the sources jar from Modrinth uploads
 
 ## 6.0.0-snapshot.1
 
-#### Changed
+### Changed
 
  - Fused block and fluid toggle to just block. ~~You don't know how cleaner it is now :')~~
  - EnhancedBlockEntities' models are also affected by the block shading toggle and thus there won't be a separate toggle for it unfortunately.
@@ -155,7 +160,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
  - Removed advanced options, they weren't that useful...
  - CurseForge uploads no longer contain the sources jar.
 
-#### Known Issues
+### Known Issues
 
  - Modrinth upload failed me :')
  - Chunks reload when saving config changes while shaders are on. ~~I forgot :)~~
@@ -163,17 +168,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## 5.1.0 (Not Coming Unfortunately)
 
-#### Changed
+### Changed
 
  - 1.19.3 support
  - Settings screen will always show the title screen panorama regardless of BedrockIfy being present.
 
-#### Fixed
+### Fixed
 
  - [##85](https://github.com/StartsMercury/simply-no-shading/issues/85) &ndash; Shading Settings Won't Save
  - Support [BedrockIfy 1.5.1](https://modrinth.com/mod/bedrockify/version/1.5.1+mc1.19.1-2)
 
-#### Technical
+### Technical
 
  - Updated Gradle Wrapper to 7.6
  - Cleaned and commented `build.gradle`, no longer relying on the extra script `mods.gradle`
@@ -193,11 +198,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## 5.1.0-pre.2
 
-#### Changed
+### Changed
 
  - 1.19.3 support
 
-#### Technical
+### Technical
 
  - Deprecated `ShadingSettingsScreen`, instead use the SpruceUI equivalent in the same subpackage
  - Deprecated `SimplyNoShadingClientMod`, instead use the direct subclass in the same subpackage
@@ -206,16 +211,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## 5.1.0-pre.1
 
-#### Changed
+### Changed
 
  - Settings screen will always show the title screen panorama regardless of BedrockIfy being present.
 
-#### Fixed
+### Fixed
 
  - [##85](https://github.com/StartsMercury/simply-no-shading/issues/85) &ndash; Shading Settings Won't Save
  - Support [BedrockIfy 1.5.1](https://modrinth.com/mod/bedrockify/version/1.5.1+mc1.19.1-2)
 
-#### Technical
+### Technical
 
  - Updated Gradle Wrapper to 7.6
  - Cleaned and commented `build.gradle`, no longer relying on the extra script `mods.gradle`
