@@ -20,6 +20,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
  - New unmapped translations are in English.
 
+## 6.0.10
+
+### Fixed
+
+ - Liquids are unaffected by the shading toggle
+
 ## 6.0.9
 
 ### Added
