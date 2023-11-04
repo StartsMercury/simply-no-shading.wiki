@@ -24,7 +24,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
- - Liquids are unaffected by the shading toggle
+ - [1.14.4] Liquids are unaffected by the shading toggle
 
 ## 6.0.9
 
