@@ -26,6 +26,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
  - Support for Minecraft 1.16.5
  - Support for Minecraft 1.15.2
+ - Support for Minecraft 1.14.4
 
 ### Removed
 
