@@ -7,9 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## Unreleased
 
+## 6.1.1
+
 ### Changes
 
- - Rewrite build script to kotlin dsl
+ - Rewrite build script to Kotlin DSL
+ - Update publish workflows to use `mc-publish`
 
 ## 6.1.0
 
