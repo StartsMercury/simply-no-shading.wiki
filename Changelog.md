@@ -13,6 +13,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
  - Rewrite build scripts to Kotlin DSL
  - Update publish workflows to use `mc-publish`
+ - Built-in resource pack format version being marked incompatible on Minecraft 1.20
 
 ## 6.1.0
 
