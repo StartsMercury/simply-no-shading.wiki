@@ -17,6 +17,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Fixed
 
  - Built-in resource pack format version being marked incompatible on Minecraft 1.20
+ - [Minecraft 1.20.2] Some mod updaters will install alpha or beta releases. This release should hopefully move users out of the publish test alpha versions.
 
 ## 6.1.0
 
