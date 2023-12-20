@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## Unreleased
 
+## 6.1.6
+
+ - Français (French) translation by [@Myuui](https://github.com/Myuui)
+
 ## 6.1.5
 
  - [1.17.1] Fix incorrect shading caused by bad vertex indexing
