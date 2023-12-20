@@ -7,6 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## Unreleased
 
+## 6.1.5
+
+ - [1.17.1] Fix incorrect shading caused by bad vertex indexing
+
+## 6.1.2&mdash;6.1.4
+
+### Technical Changes
+
+ - New publish automation
+
 ## 6.1.1
 
 ### Changes
