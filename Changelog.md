@@ -7,6 +7,22 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## Unreleased
 
+## 6.2.0
+
+### Added
+
+ - debug config syncing
+ - interactive reload on config screen
+
+### Changes
+
+ - deprecated `com.github.startsmercury.simply.no.shading` and should be replaced with new rewrite in `io.github.startsmercury.simply_no_shading`
+ - toggle shading key mapping now only toggles once when held instead of toggling untik released
+
+### Known Issues
+
+ - translations are mixed-English (hoping for volunteers)
+
 ## 6.1.6
 
  - Français (French) translation by [@Myuui](https://github.com/Myuui)
