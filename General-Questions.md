@@ -1,6 +1,6 @@
 # Questions
 
-This page hosts a variety of questions you might need answers about the mod. Feel free to create an issue for concerns with any part of the wiki.
+Not necessarily a FAQs but here are some questions I have an answer for.
 
 ## About Performance
 
@@ -24,13 +24,7 @@ Following are versions that may receive a single release:
  1. Latest snapshots
  2. Highly requested old versions
 
-Other mod loaders have been considered, and attempts have been made, but are not yet ready, stable, or fleshed out to be usable and maintainable in their current state. Quilt might be able to run this mod, but there are no guarantees. Older versions are also considered and will be part of the mod loader support.
-
-## Other Mod Loaders
-
-Maintaining potentially different code or messing with a different build plugin may take time. Compatibility for ported mods (e.g. Sodium ports to Forge like Rubidium) may factor also take time. It isn't impossible, though it isn't a huge priority.
-
-For Quilt, as long as it can support Fabric mods with no change, then it's all good.
+Other **mod loaders** have been considered, and attempts have been made, but are not yet ready, stable, or fleshed out to be usable and maintainable in their current state. Quilt might be able to run this mod, but there are no guarantees. Older versions are also considered and will be part of the mod loader support.
 
 ## More Mod Support
 
