@@ -1,6 +1,6 @@
 # History
 
-For all purposes of this history page, speaks in the first person perspective of original author of Simply No Shading [@StartsMercury](https://github.com/StartsMercury).
+Wait, how did you find this page? Anyway, for all purposes of this history page, speaks from the first-person perspective of original author of Simply No Shading [@StartsMercury](https://github.com/StartsMercury).
 
 ## Realization
 
