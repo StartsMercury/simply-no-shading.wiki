@@ -2,20 +2,29 @@
 
 This page hosts a variety of questions you might need answers about the mod. Feel free to create an issue for concerns with any part of the wiki.
 
-## Questions Around Performance
+## About Performance
 
-Simply No Shading aims to mimic the reference behavior of disabling shading and it may do it in whatever ways necessary, though with performance in mind. Despite this, Simply No Shading is **not necessarily** a performance mod.
+Simply No Shading does not necessarily improve performance, and any effect on it may be negligible. It's important to be clear that Simply No Shading does not aim to generate better performance or be another performance mod, but it still should consider performance or minimize its impact when implementing or changing features.
 
-## Supported Minecraft Versions
+A proper measure in performance is needed for actual confirmation. Anyway, here is a summary of version six and seven's modifications:
+ - for static blocks: every check for shading is modified to include another check if shading should be outright disabled; all of this happens only when building chunks
+ - for clouds: a similar check is added once for each direction and is reused for all clouds; happens only when the clouds are built
+ - for experimental entity support: it's implemented by removing the lighting mixing code in the core shaders, which might negligibly improve performance
 
-Currently, these are the target versions to support in the order of priority:
+## Supported Minecraft Versions and Mod Loaders
 
-1. Latest Minor Version (e.g. `1.20.1`)
-2. Latest Snapshot/Pre-Release/Release Candidate (e.g. `1.20.1-rc1`)
-3. Older Minor Versions of the Latest Major Version (e.g. `1.20.[1]`)
-4. Latest Minor Version of Older Major Versions (e.g. `1.19.4`, `1.18.2`)
+Following are versions that will receive the latest updates for Simply No Shading:
 
-It is currently uncertain if versions older than what Fabric supports will be supported (through Legacy Fabric). Challenges like older internal code to mess with or dependencies may delay or hinder support (e.g. my inability to make translatable texts to work on `1.17.[1]`).
+ 1. Latest major release (e.g. `1.21`, `1.21.1`, ...)
+ 2. Past major release (e.g. `1.20.6`, `1.19.4`, `1.18.2`)
+ 3. Joke updates (e.g. `24w14potato`)
+
+Following are versions that may receive a single release:
+
+ 1. Latest snapshots
+ 2. Highly requested old versions
+
+Other mod loaders have been considered, and attempts have been made, but are not yet ready, stable, or fleshed out to be usable and maintainable in their current state. Quilt might be able to run this mod, but there are no guarantees. Older versions are also considered and will be part of the mod loader support.
 
 ## Other Mod Loaders
 
@@ -25,4 +34,4 @@ For Quilt, as long as it can support Fabric mods with no change, then it's all g
 
 ## More Mod Support
 
-Reported incompatibilities with other mods that will be looked at (unless it's a conflict with OptiFine then that can't be helped). Support is not guaranteed especially for closed-source mods.
+Simply No Shading will try to maintain compatibility with other mods. There's no active search for incompatibilities, and only depends on issue reports! Compatibility with OptiFine via OptiFabric, as of now, will not be considered; similarly, closed-sourced mods are unlikely to be considered.
