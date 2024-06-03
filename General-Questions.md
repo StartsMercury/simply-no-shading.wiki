@@ -1,6 +1,6 @@
 # Questions
 
-Not necessarily a FAQs but here are some questions that have an answer for.
+Not necessarily a FAQs but here are some questions that have an answer.
 
 ## About Performance
 
