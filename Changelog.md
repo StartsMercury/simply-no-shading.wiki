@@ -29,6 +29,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
  - Updated documentation and excluded new non-api classes
  - minor typo-related fixes to some code
 
+### Deprecated
+
+ - Properly deprecated legacy `Config.Builder` and be visible in javadoc
+
 ## 7.0.0
 
 ### Removed
