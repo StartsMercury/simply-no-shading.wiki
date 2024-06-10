@@ -9,7 +9,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## 7.3.0
 
- - TODO
+### Changed
+
+ - Update `SimplyNoShading.instance()` specification to now specifically return a singleton instance/implementation
+ - Update `SimplyNoShading.configPath()` as an optional operation and allow null return value
+ - Make sure to initialize current implementation instance once (just in case)
 
 ## 7.2.1
 
