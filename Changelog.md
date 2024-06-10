@@ -7,6 +7,28 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## Unreleased
 
+## 7.3.0
+
+ - TODO
+
+## 7.2.1
+
+### Fixed
+
+ - Mixin crash with BedrockIfy
+ - Reloading on cloud shading toggle with Sodium installed
+
+## 7.2.0
+
+ - Fabric API is now optional, along with features dependent on it
+
+## 7.1.0
+
+ - Requires Fabric Loader 0.15 or later
+ - Late remove requiring SpruceUI
+ - Updated documentation and excluded new non-api classes
+ - minor typo-related fixes to some code
+
 ## 7.0.0
 
 ### Removed
