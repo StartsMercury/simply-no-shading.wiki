@@ -8,20 +8,23 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## Unreleased
 
 ## 7.4.0
+### Added
+
+ - Entity shading toggle. A resource pack reload will occur when toggled.
 
 ### Changed
 
- - Entity shading can be toggled similar to blocks and clouds
+ - Entity shading is now stable and can be toggled similar to blocks and clouds
+ - Entity shading will no longer affect items in the inventory and other stuff in GUIs
 
 ### Fixed
 
- - Entity shading affects stuff in the inventory and friends
- - Toggle Hand Held Item Shading [#8](https://github.com/StartsMercury/simply-no-shading/issues/8)
- - Be able to disable entity shadow [#113](https://github.com/StartsMercury/simply-no-shading/issues/113)
+ - Toggle Hand Held Item Shading #8 
+ - Be able to disable entity shadow #113 
 
 ### Deprecated
 
- - Experimental entity shading is deprecated, prefer the new toggle
+ - Experimental entity shading resource pack is now deprecated, prefer the new toggle
 
 ## 7.3.0
 
