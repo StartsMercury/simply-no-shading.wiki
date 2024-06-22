@@ -7,6 +7,20 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## Unreleased
 
+## 7.4.0
+
+### Changed
+
+ - Entity shading can be toggled similar to blocks and clouds
+
+### Fixed
+
+ - Entity shading affects stuff in the inventory and friends
+
+### Deprecated
+
+ - Experimental entity shading is deprecated, prefer the new toggle
+
 ## 7.3.0
 
 ### Changed
