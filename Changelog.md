@@ -16,6 +16,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Fixed
 
  - Entity shading affects stuff in the inventory and friends
+ - Toggle Hand Held Item Shading [#8](https://github.com/StartsMercury/simply-no-shading/issues/8)
+ - Be able to disable entity shadow [#113](https://github.com/StartsMercury/simply-no-shading/issues/113)
 
 ### Deprecated
 
