@@ -8,6 +8,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## Unreleased
 
 ## 7.4.0
+
 ### Added
 
  - Entity shading toggle. A resource pack reload will occur when toggled.
@@ -19,8 +20,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
- - Toggle Hand Held Item Shading #8 
- - Be able to disable entity shadow #113 
+ - Toggle Hand Held Item Shading [#8](https://github.com/StartsMercury/simply-no-shading/issues/8)
+ - Be able to disable entity shadow [#113](https://github.com/StartsMercury/simply-no-shading/issues/113)
 
 ### Deprecated
 
