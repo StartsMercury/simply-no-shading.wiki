@@ -18,6 +18,11 @@ Here are some technical information:
 
 ## Supported Minecraft Versions and Mod Loaders
 
+> [!NOTE]
+> Target versions are currently being reconsidered. It may be something like this:
+> * version `7.x` will remain in maintenance for the same target Minecraft versions, older versions may be considered.
+> * versions `8.x` or later will likely only be maintained for the latest version of Minecraft.
+
 Simply No Shading should be simple enough to port to many version of Minecraft, both old and new. Though there's only so little time to support a few subset of it all.
 
 Following are versions that will receive the latest updates for Simply No Shading:
