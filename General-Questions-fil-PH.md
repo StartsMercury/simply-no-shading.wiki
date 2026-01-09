@@ -18,6 +18,11 @@ Narito ang ilang aghimuing kabatiran o _technical information_:
 
 ## Mga Taguyod na Bersiyon ng Minecraft at Mga Mod Loader
 
+> [!NOTE]
+> Kasalukuyang isinaalang-alang ang Mga Taguyod na Bersiyon. Maaaring ito ang magiging pag-aasikaso:
+> * bersiyong `7.x` ay mamamalagi para sa parehong mga bersiyon ng Minecraft, maaaring isaalanganin ang mas matatatanda pa.
+> * bersiyong `8.x` at sumusunod nito ay malamang na mamamalagi lamang sa pinakabagong bersiyon ng Minecraft.
+
 Dapat payak ang Simply No Shading upang mahulma sa maraming bersiyon ng Minecraft, maluma man o mabago. Bagama't kakaunti lang ang panahon sa pagtataguyod.
 
 Sumusunod ang mga bersiyong makatatanggap ng mga pinakabagong pagbabago sa Simply No Shading: 
